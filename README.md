@@ -16,6 +16,9 @@ Prompt Workspace adalah pustaka prompt berbasis browser yang dirancang untuk men
 - Import/export JSON dan sinkronisasi opsional melalui private GitHub Gist.
 - Layout responsif dengan bottom navigation, full-screen preview, dan bottom-sheet editor di mobile.
 - Dukungan keyboard, focus state, `prefers-reduced-motion`, serta opsi reduced motion manual.
+- Lima tema warna tersimpan: Midnight, Aurora, Ocean, Ember, dan Paper.
+- Animated ambient background dan cursor glow dengan click sparks yang dapat dimatikan dari Settings.
+- Web icon lengkap untuk favicon, Apple touch icon, dan ukuran aplikasi 192/512 px.
 
 ## Menjalankan aplikasi
 
@@ -61,7 +64,9 @@ Token dan Gist ID hanya disimpan di browser. Jangan membagikan token atau memasu
 
 ```text
 prompt2/
+├── assets/             # Favicon dan web app icons
 ├── index.html          # UI, style, dan logika aplikasi
+├── manifest.webmanifest # Metadata web app dan icon sizes
 ├── README.md           # Dokumentasi proyek
 └── UI_UX_PROPOSAL.md   # Arah desain dan workflow
 ```
